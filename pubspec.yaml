@@ -1,0 +1,42 @@
+name: farm_expert
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI and icons
+  cupertino_icons: ^1.0.8
+
+  # Local database
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # File system paths
+  path_provider: ^2.1.5
+
+  # Device features
+  image_picker: ^1.0.8
+  geolocator: ^11.1.0
+
+  # State management
+  provider: ^6.1.2
+
+  # Linting
+  flutter_lints: ^5.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  # assets:
+  #   - images/
